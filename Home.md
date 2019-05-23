@@ -37,7 +37,7 @@ void showEffect(uint8_t wait){
 }
 ...
 ```
-See (The full sketch)[https://github.com/ajith/arduino_sketches/tree/master/multiple_strips_basic] for more details on how each standard pattern was modified to support the multiple strip use case.
+See [The full sketch](https://github.com/ajith/arduino_sketches/tree/master/multiple_strips_basic) for more details on how each standard pattern was modified to support the multiple strip use case.
 
 ## Power
 3 DC-DC buck converters were used as a means of supporting the power requirements of the strips. This was obviously over-engineered (each strip was 15 LEDs and even at the theoretical maximum (60mA per LED), would not exceed 2.7A for 3 strips). The actual current demands were much less, mostly at the 1A range for the entire system (I assume the large discrepancy is caused by the system not activating all the LEDs at full brightness. The actual current demand seems to be around 10 to 15 mA). 
