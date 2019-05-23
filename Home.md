@@ -50,4 +50,4 @@ The final system was assembled on a wooden board with LED strip connectors
 
 The final lantern looked great, even with a limited set of light patterns
 
-<iframe src="https://photos.app.goo.gl/Ku7WmGiT8PwQF255A"/>
+[![Finished Vesak Lantern](http://img.youtube.com/vi/1sHcO5bhqOM/0.jpg)](http://www.youtube.com/watch?v=1sHcO5bhqOM "Finished Vesak Lantern")
