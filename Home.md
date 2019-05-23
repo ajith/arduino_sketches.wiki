@@ -48,3 +48,6 @@ As a result of the buck converters, the input voltage was flexible. We could eit
 The final system was assembled on a wooden board with LED strip connectors
 ![Finished Board](https://user-images.githubusercontent.com/44736/58234976-b5794980-7cf4-11e9-813c-4d418a29ac15.png)
 
+The final lantern looked great, even with a limited set of light patterns
+
+<iframe src="https://photos.app.goo.gl/Ku7WmGiT8PwQF255A"/>
