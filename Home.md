@@ -48,6 +48,11 @@ As a result of the buck converters, the input voltage was flexible. We could eit
 The final system was assembled on a wooden board with LED strip connectors
 ![Finished Board](https://user-images.githubusercontent.com/44736/58234976-b5794980-7cf4-11e9-813c-4d418a29ac15.png)
 
-The final lantern looked great, even with a limited set of light patterns
+The final lantern looked great, even with a limited set of light patterns (This link leads to a Youtube video)
 
 [![Finished Vesak Lantern](http://img.youtube.com/vi/1sHcO5bhqOM/0.jpg)](http://www.youtube.com/watch?v=1sHcO5bhqOM "Finished Vesak Lantern")
+
+## Lessons Learned
+1. The connectors ([Amazon link](https://smile.amazon.com/gp/product/B00NBSH4CA)) made it much easier to assemble and disassemble the lantern.
+1. Having all outputs exactly the same made it much easier to wire. Since the cabling did not have to be plugged into specific outputs, the wiring process was quick and flexible. This also yielded a certain safety aspect since if a PWM pin malfunctioned, it could have been fed from an existing, working PWM pin (Several light strips can be run off the same PWM output).
+
